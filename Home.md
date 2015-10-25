@@ -7,6 +7,7 @@ Welcome to the WPF-MediaKit wiki!
 http://jmorrill.hjtcentral.com 
 
 **Examples:**
+
 DvdPlayerElement
 
 \<WPFMediaKit:DvdPlayerElement x:Name="dvdPlayer"
