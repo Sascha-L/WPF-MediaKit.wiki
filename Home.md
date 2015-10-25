@@ -18,6 +18,7 @@ http://jmorrill.hjtcentral.com
         LoadedBehavior="Play"
         /\>
 
+>
     var player = new DvdPlayerElement();
     player.BeginInit();
     player.PlayOnInsert = true;
