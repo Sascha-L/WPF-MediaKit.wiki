@@ -1,9 +1,11 @@
 Welcome to the WPF-MediaKit wiki!
 
 **Project Description**
+
  A library to quickly build DirectShow and MediaFoundation media player controls in WPF. The kit comes with a MediaElement replacement, a VideoCaptureElement for web cams and a DVDPlayerElement that plays DVDs and supports interactive menus.
 
 **Author's Blog**
+
 http://jmorrill.hjtcentral.com 
 
 **Examples:**
