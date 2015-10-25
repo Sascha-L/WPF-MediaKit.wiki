@@ -13,15 +13,14 @@ http://jmorrill.hjtcentral.com
 * DvdPlayerElement
 
 >
-    \<WPFMediaKit:DvdPlayerElement
+    <WPFMediaKit:DvdPlayerElement
         x:Name="dvdPlayer"
         Stretch="Fill"
         Volume="1"
         PlayOnInsert="true"
         LoadedBehavior="Play"
-        /\>
+        />
 
->
     var player = new DvdPlayerElement();
     player.BeginInit();
     player.PlayOnInsert = true;
@@ -32,7 +31,7 @@ http://jmorrill.hjtcentral.com
 * VideoCaptureElement (aka Webcam control)
 
 >
-    \<WPFMediaKit:VideoCaptureElement
+    <WPFMediaKit:VideoCaptureElement
          x:Name="videoCapElement"
          LoadedBehavior="Play"
          DesiredPixelWidth="320"
@@ -40,7 +39,7 @@ http://jmorrill.hjtcentral.com
          Stretch="Fill"
          VideoCaptureSource="{Binding Path=CaptureDeviceName}"
          FPS="30"
-         /\>
+         />
 
 To build the EVR Custom Presenter (Vista Only):
 
