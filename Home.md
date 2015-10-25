@@ -10,6 +10,7 @@ http://jmorrill.hjtcentral.com
 
 * DvdPlayerElement
 
+>
     \<WPFMediaKit:DvdPlayerElement
         x:Name="dvdPlayer"
         Stretch="Fill"
@@ -28,6 +29,7 @@ http://jmorrill.hjtcentral.com
 
 * VideoCaptureElement (aka Webcam control)
 
+>
     \<WPFMediaKit:VideoCaptureElement
          x:Name="videoCapElement"
          LoadedBehavior="Play"
