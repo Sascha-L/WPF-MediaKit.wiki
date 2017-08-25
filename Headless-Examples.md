@@ -1,5 +1,4 @@
 # Headless Examples
-
 Examples of using WPF-MediaKit headless - without GUI, e.g. as a service.
 
 ## Playing Sounds
