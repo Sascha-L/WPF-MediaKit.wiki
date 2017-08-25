@@ -1,34 +1,6 @@
-Welcome to the WPF MediaKit wiki!
+A library to quickly build DirectShow media player controls in WPF. The kit comes with a video player `MediaUriElement` (a WPF `MediaElement` replacement), a `VideoCaptureElement` for web cams and a `DVDPlayerElement` that plays DVDs and supports interactive menus.
 
-**Examples:**
+The library requires the DirectShow codecs (filters) installed, see the section [[Codecs]].
 
-* DvdPlayerElement
+For more topics, see the list of pages.
 
->
-    <WPFMediaKit:DvdPlayerElement
-        x:Name="dvdPlayer"
-        Stretch="Fill"
-        Volume="1"
-        PlayOnInsert="true"
-        LoadedBehavior="Play"
-        />
-
-    var player = new DvdPlayerElement();
-    player.BeginInit();
-    player.PlayOnInsert = true;
-    player.DvdDirectory = new Uri(@"d:\VIDEO_TS");
-    player.EndInit();
-    panel.Children.Add(player);
-
-* VideoCaptureElement (aka Webcam control)
-
->
-    <WPFMediaKit:VideoCaptureElement
-         x:Name="videoCapElement"
-         LoadedBehavior="Play"
-         DesiredPixelWidth="320"
-         DesiredPixelHeight="240"
-         Stretch="Fill"
-         VideoCaptureSource="{Binding Path=CaptureDeviceName}"
-         FPS="30"
-         />
