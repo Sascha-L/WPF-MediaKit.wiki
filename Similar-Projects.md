@@ -11,4 +11,5 @@
 * [NReco.VideoConverter](https://www.nrecosite.com/video_converter_net.aspx) - no playback, commercial
 
 ## Vlc
+* [Meta.Vlc](https://github.com/higankanshi/Meta.Vlc)
 * [Vlc.DotNet](https://github.com/ZeBobo5/Vlc.DotNet)
