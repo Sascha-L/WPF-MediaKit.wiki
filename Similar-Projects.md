@@ -9,3 +9,6 @@
 * [StreamPlayerControl](https://github.com/jacobbo/WebEye/tree/master/StreamPlayerControl)
 * [FFMpegSharp](https://github.com/vladjerca/FFMpegSharp) - no playback
 * [NReco.VideoConverter](https://www.nrecosite.com/video_converter_net.aspx) - no playback, commercial
+
+## Vlc
+* [Vlc.DotNet](https://github.com/ZeBobo5/Vlc.DotNet)
