@@ -1,0 +1,2 @@
+# Logging
+The library use own [`ILog`](/Sascha-L/WPF-MediaKit/blob/master/Source/ILog.cs) interface for logging. Configure [`LogManager.LoggerFunc()`](/Sascha-L/WPF-MediaKit/blob/master/Source/LogManager.cs) for the custom logging. Set it to `NullLog.Instance` to disable the logging completely. Subclass `DebugTraceLog` to customise the `System.Diagnostics.Trace` or take it as an example to create own logging proxy class.
