@@ -1,6 +1,8 @@
 # Headless Examples
 Examples of using WPF-MediaKit headless - without GUI, e.g. as a service.
 
+Note, these examples demonstrates just basic functionality. E.g. you should hook on `MediaOpened`, `MediaFailed` events to catch the errors, etc.
+
 ## Play Sounds
 ```c#
 static void Main(string[] args)
@@ -17,3 +19,29 @@ static void Main(string[] args)
 ```
 
 ### Grab Screenshots
+```c#
+static void Main(string[] args)
+{
+    IntPtr backBuffer;
+    _player = new MediaUriPlayer();
+    _player.EnsureThread(ApartmentState.MTA);
+    _player.NewAllocatorFrame += () => GrabScreenShot(backBuffer);
+    _player.NewAllocatorSurface += (s, b) => backBuffer = b;
+    _player.Dispatcher.BeginInvoke(new Action(() =>
+    {
+        _player.AudioDecoder = null;
+        _player.AudioRenderer = null;
+        _player.Source = source;
+        _player.MediaPosition = second * MediaPlayerBase.DSHOW_ONE_SECOND_UNIT;
+        _player.Pause();
+    }));
+    Console.ReadKey();
+}
+
+private static void GrabScreenShot(IntPtr backBuffer)
+{
+    // grab the screenshot, e.g.
+    D3DImage d3d = new D3DImage();
+    D3DImageUtils.SetBackBufferWithLock(d3d, backBuffer);
+}
+```
