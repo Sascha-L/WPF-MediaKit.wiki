@@ -1,7 +1,7 @@
 # Headless Examples
 Examples of using WPF-MediaKit headless - without GUI, e.g. as a service.
 
-## Playing Sounds
+## Play Sounds
 ```c#
 static void Main(string[] args)
 {
@@ -15,3 +15,5 @@ static void Main(string[] args)
     Console.ReadKey();
 }
 ```
+
+### Grab Screenshots
