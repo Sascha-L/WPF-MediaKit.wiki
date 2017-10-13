@@ -9,5 +9,8 @@ WPF-MediaKit itself does not play any media, it's the problem of the codecs used
 #### How to use HW acceleration
 See [Wiki HW Acceleration](/Sascha-L/WPF-MediaKit/wiki/Usage#performance-hw-acceleration).
 
+#### How to grab a screenshot
+Use `MediaUriPlayer.CloneSingleFrameD3DImage()` or, when offscree, see the [Wiki Headless Examples](/Sascha-L/WPF-MediaKit/wiki/Headless-Examples).
+
 #### How to use custom `MediaUriPlayer` subclass
 You may modify some behaviour to subclass the `MediaUriPlayer`. Then subclass the `MediaUriElement`, too and override the `OnRequestMediaPlayer` to return your player.
