@@ -11,6 +11,7 @@ See [Wiki HW Acceleration](/Sascha-L/WPF-MediaKit/wiki/Usage#performance-hw-acce
 
 #### How to grab a screenshot
 Use `MediaUriPlayer.CloneSingleFrameD3DImage()` or, when offscree, see the [Wiki Headless Examples](/Sascha-L/WPF-MediaKit/wiki/Headless-Examples).
+Do not use `MediaDetector` since it does not work for all file formats (happy to see some PR to fix that).
 
 #### How to use custom `MediaUriPlayer` subclass
 You may modify some behaviour to subclass the `MediaUriPlayer`. Then subclass the `MediaUriElement`, too and override the `OnRequestMediaPlayer` to return your player.
