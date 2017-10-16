@@ -43,6 +43,7 @@ private static void GrabScreenShot(IntPtr backBuffer)
     // grab the screenshot, e.g.
     D3DImage d3d = new D3DImage();
     D3DImageUtils.SetBackBufferWithLock(d3d, backBuffer);
+    // display or process the d3d
 }
 ```
 
