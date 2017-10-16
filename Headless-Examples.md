@@ -45,3 +45,5 @@ private static void GrabScreenShot(IntPtr backBuffer)
     D3DImageUtils.SetBackBufferWithLock(d3d, backBuffer);
 }
 ```
+
+Also, see the Gist [VideoScreenGrabber.cs](https://gist.github.com/xmedeko/e8d52f19ba6d9c4ecaf1ce56e93f48f1) for the more elaborate example.
