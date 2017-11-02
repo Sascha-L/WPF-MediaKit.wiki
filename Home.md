@@ -4,3 +4,9 @@ The library requires the DirectShow codecs (filters) installed, see the section 
 
 For more topics, see the list of pages.
 
+## DirectShow
+A brief intro into the DirectShow.
+
+* [MSDN DirectShow](http://www.gdcl.co.uk/2013/01/10/DirectShow-and-beyond.html)
+* [Geraint Davies's pages about DirectShow](http://www.gdcl.co.uk/dshow.htm) (Geraint Davies was the main architect of the DirectShow).
+
