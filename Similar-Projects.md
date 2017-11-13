@@ -13,3 +13,4 @@
 ## Vlc
 * [Meta.Vlc](https://github.com/higankanshi/Meta.Vlc)
 * [Vlc.DotNet](https://github.com/ZeBobo5/Vlc.DotNet)
+* [VLC.MediaElement](https://github.com/kakone/VLC.MediaElement)
