@@ -17,4 +17,7 @@ Do not use `MediaDetector` since it does not work for all file formats (happy to
 You may modify some behaviour to subclass the `MediaUriPlayer`. Then subclass the `MediaUriElement`, too and override the `OnRequestMediaPlayer` to return your player.
 
 #### `SpeedRatio` is ignored
-It depends on the codec used. Some codecs support speed ratio up to 4x, some just up to 2x. See [#34](/Sascha-L/WPF-MediaKit/issues/34). 
+It depends on the codec used. Some codecs support speed ratio up to 4x, some just up to 2x. See [#34](/Sascha-L/WPF-MediaKit/issues/34).
+
+#### `VideoCaptureElement.EnableSampleGrabbing` does not work
+Some cameras need to connect the pin, see [issue #6](https://github.com/Sascha-L/WPF-MediaKit/issues/6#issuecomment-337436389).
