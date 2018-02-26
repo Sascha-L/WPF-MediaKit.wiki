@@ -32,3 +32,23 @@ panel.Children.Add(player);
     VideoCaptureSource="{Binding Path=CaptureDeviceName}"
     FPS="30"
 />
+```
+
+## Clone video to another element
+... or how to display one video in multiple elements at the same time. (See also [this answer](https://github.com/Sascha-L/WPF-MediaKit/issues/72#issuecomment-368341178) in Issues.)
+```xml
+<WPFMediaKit:VideoCaptureElement
+    x:Name="myCamera"
+    LoadedBehavior="Play"
+    DesiredPixelWidth="1280"
+    DesiredPixelHeight="960"
+    Stretch="Fill"
+    VideoCaptureSource="{Binding Path=CaptureDeviceName}"
+    FPS="30"
+/>
+<ContentControl x:Name="myCameraCloneWrap" />
+```
+... and code: 
+```c#
+myCameraCloneWrap.Content = myCamera.CloneD3DRenderer();
+```
