@@ -4,7 +4,7 @@
 WPF-MediaKit itself does not play any media, it's the problem of the codecs used. E.g. can any other DirectShow player (like [MPC-HC](Codecs)) play that URL/file? If not, then the WPF-MediaKit cannot play it, too.
 
 #### Cannot play transparent mov, avi
-[LAVFilters does not return alpha channel](https://github.com/Nevcairiel/LAVFilters/issues/90), for some workarounds, see [#45](https://github.com/Sascha-L/WPF-MediaKit/issues/45#issuecomment-327092954).
+[LAVFilters does not return alpha channel](https://github.com/Nevcairiel/LAVFilters/issues/90), for some workarounds, see [#87](https://github.com/Sascha-L/WPF-MediaKit/issues/87#issuecomment-419814454) and [#45](https://github.com/Sascha-L/WPF-MediaKit/issues/45#issuecomment-327092954).
 
 #### How to use HW acceleration
 See [Wiki HW Acceleration](/Sascha-L/WPF-MediaKit/wiki/Usage#performance-hw-acceleration).
